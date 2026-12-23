@@ -86,7 +86,12 @@ I'm a **Software Developer at MindTech Solution Pvt Ltd**, based in Mumbai, Indi
 ### 📊 GitHub Stats
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AJMAC5600&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AJMAC5600&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AJMAC5600&theme=tokyonight&hide_border=true" height="170" alt="Contribution streak"/>
 </p>
 
 ---
