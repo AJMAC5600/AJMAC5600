@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Abhishek Jha, Software Developer at MindTech Solution, Mumbai India">
+  <defs>
+    <linearGradient id="banl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f6f8ff"/>
+      <stop offset="1" stop-color="#fdf2f8"/>
+    </linearGradient>
+    <linearGradient id="banl-name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="0.5" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.35 0;1.1 0;-0.35 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="banl-orb-cyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="banl-orb-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="banl-scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0891b2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#0891b2" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="banl-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0 H0 V48" fill="none" stroke="#0f172a" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="banl-code-clip">
+      <rect x="650" y="126" width="490" height="0">
+        <animate attributeName="height" values="0;20;46;72;98;124;150;176;202;202" dur="9s" begin="0.5s" repeatCount="indefinite" calcMode="discrete"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style type="text/css"><![CDATA[
+    .mono { font-family: "Cascadia Code", Consolas, "Courier New", monospace; }
+    .sans { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    @keyframes banl-breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .orb-c { animation: banl-breathe 9s ease-in-out infinite; }
+    .orb-v { animation: banl-breathe 11s ease-in-out infinite 1.5s; }
+    @keyframes banl-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+    .pulse { animation: banl-pulse 2.2s ease-in-out infinite; }
+    @keyframes banl-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .blink { animation: banl-blink 1.1s steps(1) infinite; }
+    @keyframes banl-role { 0%, 26% { opacity: 1; } 34%, 100% { opacity: 0; } }
+    .role { opacity: 0; animation: banl-role 12s linear infinite; }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: 4s; }
+    .r3 { animation-delay: 8s; }
+    @media (prefers-reduced-motion: reduce) {
+      .orb-c, .orb-v, .pulse, .blink, .role { animation: none; }
+      .role { opacity: 0; }
+      .r1 { opacity: 1; }
+    }
+  ]]></style>
+
+  <rect x="0" y="0" width="1200" height="480" fill="url(#banl-bg)"/>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#banl-grid)"/>
+  <circle class="orb-c" cx="930" cy="40" r="240" fill="url(#banl-orb-cyan)"/>
+  <circle class="orb-v" cx="170" cy="450" r="260" fill="url(#banl-orb-violet)"/>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="20" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <circle cx="60" cy="44" r="6" fill="#ef4444"/>
+  <circle cx="84" cy="44" r="6" fill="#f59e0b"/>
+  <circle cx="108" cy="44" r="6" fill="#10b981"/>
+
+  <rect x="48" y="64" width="318" height="30" rx="15" fill="#ecfeff" stroke="#a5f3fc"/>
+  <circle class="pulse" cx="67" cy="79" r="5" fill="#059669"/>
+  <text class="mono" x="82" y="84" font-size="11" letter-spacing="1.5" fill="#0369a1">SOFTWARE DEVELOPER @ MINDTECH</text>
+
+  <text class="mono" x="48" y="130" font-size="15" fill="#059669">$ whoami --verbose</text>
+  <rect class="blink" x="206" y="117" width="9" height="16" fill="#059669"/>
+
+  <text class="sans" x="44" y="200" font-size="56" font-weight="800" letter-spacing="1" fill="url(#banl-name)">ABHISHEK JHA</text>
+
+  <text class="sans role r1" x="48" y="242" font-size="22" font-weight="600" fill="#0f172a">Software Developer</text>
+  <text class="sans role r2" x="48" y="242" font-size="22" font-weight="600" fill="#4f46e5">Full-Stack Engineer</text>
+  <text class="sans role r3" x="48" y="242" font-size="22" font-weight="600" fill="#0d9488">React · .NET · Python</text>
+
+  <text class="sans" x="48" y="274" font-size="14.5" fill="#475569">Crafting seamless digital experiences from Mumbai, India.</text>
+
+  <rect x="48" y="300" width="112" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="mono" x="60" y="320" font-size="11" fill="#334155" letter-spacing="1">MUMBAI, IN</text>
+  <rect x="170" y="300" width="104" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="mono" x="182" y="320" font-size="11" fill="#334155" letter-spacing="1">FULL-STACK</text>
+  <rect x="284" y="300" width="98" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text class="mono" x="296" y="320" font-size="11" fill="#334155" letter-spacing="1">ML / DATA</text>
+
+  <text class="mono" x="48" y="404" font-size="11" fill="#94a3b8" letter-spacing="1">github.com/AJMAC5600</text>
+
+  <rect x="628" y="72" width="524" height="336" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#e2e8f0"/>
+  <circle cx="652" cy="92" r="5" fill="#ef4444"/>
+  <circle cx="672" cy="92" r="5" fill="#f59e0b"/>
+  <circle cx="692" cy="92" r="5" fill="#10b981"/>
+  <text class="mono" x="712" y="97" font-size="12" fill="#64748b">abhishek.ts</text>
+  <line x1="628" y1="112" x2="1152" y2="112" stroke="#e2e8f0"/>
+
+  <g clip-path="url(#banl-code-clip)">
+    <g class="mono" font-size="15">
+      <text x="668" y="140" fill="#cbd5e1" text-anchor="end">1</text>
+      <text x="684" y="140"><tspan fill="#7c3aed">const</tspan><tspan fill="#0369a1"> abhishek</tspan><tspan fill="#94a3b8"> = {</tspan></text>
+      <text x="668" y="166" fill="#cbd5e1" text-anchor="end">2</text>
+      <text x="684" y="166"><tspan fill="#0369a1">  role</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"Software Developer"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="668" y="192" fill="#cbd5e1" text-anchor="end">3</text>
+      <text x="684" y="192"><tspan fill="#0369a1">  company</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"MindTech Solution"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="668" y="218" fill="#cbd5e1" text-anchor="end">4</text>
+      <text x="684" y="218"><tspan fill="#0369a1">  city</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"Mumbai, India"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="668" y="244" fill="#cbd5e1" text-anchor="end">5</text>
+      <text x="684" y="244"><tspan fill="#0369a1">  stack</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#047857">"React"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#047857">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#047857">"Python"</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="668" y="270" fill="#cbd5e1" text-anchor="end">6</text>
+      <text x="684" y="270"><tspan fill="#0369a1">  focus</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"clean UX, real products"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="668" y="296" fill="#cbd5e1" text-anchor="end">7</text>
+      <text x="684" y="296"><tspan fill="#0369a1">  mindset</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"ship, learn, repeat"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="668" y="322" fill="#cbd5e1" text-anchor="end">8</text>
+      <text x="684" y="322"><tspan fill="#94a3b8">};</tspan></text>
+    </g>
+  </g>
+  <rect class="blink" x="684" y="332" width="9" height="16" fill="#0891b2"/>
+
+  <g>
+    <rect x="0" y="-120" width="1200" height="120" fill="url(#banl-scan)">
+      <animate attributeName="y" values="-120;480" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
